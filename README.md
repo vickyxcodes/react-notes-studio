@@ -23,61 +23,6 @@ A modern notes app built with React and Vite. React Notes Studio lets you quickl
 - ESLint
 - Component-focused CSS classes
 
-## Project Structure
-
-```text
-src/
-  components/
-    AppHeader.jsx
-    EmptyState.jsx
-    ErrorBoundary.jsx
-    NoteCard.jsx
-    NoteComposer.jsx
-    NoteList.jsx
-  hooks/
-    useNotes.js
-  utils/
-    constants.js
-    notes.js
-    storage.js
-  App.css
-  App.jsx
-  index.css
-  main.jsx
-```
-
-## Getting Started
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Build for production:
-
-```bash
-npm run build
-```
-
-Preview the production build:
-
-```bash
-npm run preview
-```
-
-Run lint checks:
-
-```bash
-npm run lint
-```
-
 ## App Architecture
 
 `App.jsx` is intentionally small and only composes the main experience. State management lives in `useNotes`, note formatting and creation logic lives in `utils/notes.js`, and storage safety is isolated in `utils/storage.js`.
@@ -93,15 +38,6 @@ The UI is split into focused components so each file has one clear job:
 
 ## Production Notes
 
-- `node_modules` and `dist` are ignored by git.
 - The app uses `crypto.randomUUID()` for stable note IDs.
 - `localStorage` reads and writes are wrapped in `try/catch` so private browsing or quota issues do not crash the app.
 - The production bundle can be verified with `npm run build`.
-
-## Repository
-
-Suggested repository name:
-
-```text
-react-notes-studio
-```
